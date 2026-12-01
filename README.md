@@ -1,6 +1,6 @@
 # KrakenD Examples Repository
 
-Welcome to the KrakenD Examples repository. This repository contains various examples demonstrating different features and configurations of the KrakenD API Gateway. Below you will find a list of the examples contained in this repository, along with a brief description and links to each example.
+Welcome to the KrakenD Examples repository. For the full reference, see the [documentation](https://www.krakend.io/docs/). This repository contains various examples demonstrating different features and configurations of the KrakenD API Gateway. Below you will find a list of the examples contained in this repository, along with a brief description and links to each example.
 
 ## Examples
 
